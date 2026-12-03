@@ -48,10 +48,10 @@ class SnapshotTransformationE2ETest extends SnapshotMigrationE2EBase {
         SnapshotTransformerChain snapshotTransformerChain() {
             return SnapshotTransformerChain.builder()
                     .register(SnapshotTransformation
-                                      .pathFrom(VersionedType.of(DWELLING_NAME, OLD_VERSION))
+                                      .from(VersionedType.of(DWELLING_NAME, OLD_VERSION))
                                       .to(MessageType.DEFAULT_VERSION)
                                       .transform(DwellingV0.class, SnapshotTransformationE2ETest::map)
-                                      .build())
+                                      )
                     .build();
         }
     }
@@ -141,6 +141,7 @@ class SnapshotTransformationE2ETest extends SnapshotMigrationE2EBase {
         // then
         System.out.println("PROBE e2e throw: load=" + loadFailure);
         System.out.println("PROBE e2e throw: command=" + commandFailure);
+        System.out.println("PROBE e2e throw: goldPerTroop=" + goldPerTroopAfterLoading(dwellingId));
         assertThat(loadFailure).as("load").isNull();
         assertThat(commandFailure).as("command").isNull();
     }
