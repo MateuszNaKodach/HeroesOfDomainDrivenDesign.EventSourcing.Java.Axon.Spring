@@ -30,7 +30,7 @@
 		<assertj.version>3.27.7</assertj.version>
 		<axon.version>5.5.0-SNAPSHOT</axon.version>
 		<!-- probe/pr815: -Daxoniq.version=5.5.0-PR815E2E-PR-SNAPSHOT (PR 815 merged into main) or ...-MAIN-SNAPSHOT -->
-		<axoniq.version>5.5.0-PR815-6d33868f-SNAPSHOT</axoniq.version>
+		<axoniq.version>5.5.0-PR815-55ad89e6-SNAPSHOT</axoniq.version>
 		<axon5.version>5.4.0</axon5.version>
 		<axoniq-console.version>1.9.3</axoniq-console.version>
 		<datasource-micrometer.version>1.4.1</datasource-micrometer.version>
