@@ -34,6 +34,10 @@ Runtime dependency set is unchanged apart from versions: `axonserver-connector-j
 
 ## Regression 1: void command results fail over Axon Server (worked around)
 
+Update 2026-12-31: fixed upstream in 5.4.1. The app now runs on 5.4.4, and the workaround with its unit test is removed.
+`AxonServerVoidCommandResultCanaryTest` became `AxonServerVoidCommandResultTest`, a plain regression test. The rest of
+this section describes the app as it was on 5.4.0.
+
 What worked before: on 5.3.0-SNAPSHOT a command whose handler returns nothing, dispatched through Axon Server,
 completed `commandGateway.send(...).resultAs(Void.class)` with `null`.
 
