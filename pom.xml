@@ -96,6 +96,13 @@
 			<artifactId>axoniq-spring-boot-starter</artifactId>
 			<version>${axon.version}</version>
 		</dependency>
+		<!-- Converts snapshots stored in an older shape of an entity, see DwellingSnapshotTransformationTest -->
+		<dependency>
+			<groupId>io.axoniq.framework</groupId>
+			<artifactId>axoniq-message-transformation</artifactId>
+			<version>${axon.version}</version>
+			<scope>test</scope>
+		</dependency>
 
 		<!-- Distributed tracing (feature 3594).
 		     Tracing ships inside the framework modules themselves: the tracing API and the
